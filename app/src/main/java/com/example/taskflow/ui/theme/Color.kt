@@ -1,0 +1,25 @@
+package com.example.taskflow.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Evergreen = Color(0xFF1E6B57)
+val OnEvergreen = Color(0xFFFFFFFF)
+val Mint = Color(0xFFC6F0E1)
+val OnMint = Color(0xFF002117)
+val Terracotta = Color(0xFFE2613C)
+val OnTerracotta = Color(0xFFFFFFFF)
+val Peach = Color(0xFFFFDBCF)
+val OnPeach = Color(0xFF3B0900)
+val Sand = Color(0xFF8A6D1F)
+val SandLight = Color(0xFFFFE08A)
+val Cream = Color(0xFFF7F4EC)
+val Ink = Color(0xFF1B1E1A)
+val Paper = Color(0xFFFFFCF5)
+val Mist = Color(0xFFE6E1D5)
+val Stone = Color(0xFF494740)
+val Pencil = Color(0xFF7A776D)
+val Chalk = Color(0xFFD5D0C4)
+val Bark = Color(0xFF12140F)
+val NightPaper = Color(0xFF191B15)
+val NightInk = Color(0xFFE5E3D8)
+val ErrorRed = Color(0xFFBA1A1A)
